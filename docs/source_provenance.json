@@ -1,0 +1,99 @@
+{
+  "edupic_commit": "32050728c961a317d6d6acd6bc86d026da403326",
+  "edupic_repository": "https://github.com/donkozoltan/eduPIC",
+  "source_files": [
+    {
+      "file": "src/plasma_2d/pic2d.py",
+      "original_sha256": "c86993640b3803396231f9c37957ae13706c8c48a3d60c2065bbcb0f14425a8a"
+    },
+    {
+      "file": "src/plasma_2d/native.py",
+      "original_sha256": "339951bf8efeb94165baa615f7de3ccce97beda2206a1a44b0453013845fba5b"
+    },
+    {
+      "file": "src/plasma_2d/native_particles.cpp",
+      "original_sha256": "82ed26d6d1ed735d0010e40a39dd04e4f94595295ce5c95042c33b98d780faea"
+    },
+    {
+      "file": "src/plasma_2d/continue_sampling.py",
+      "original_sha256": "a17e123166e59c54cb4e3609c8cf5fae405bee1a83d71eb41e964dedd81df263"
+    },
+    {
+      "file": "src/plasma_2d/check_numerics.py",
+      "original_sha256": "40ec3a72b7402f9cb3ea73d3ba0ea7e1e817810257c1e37bb130220fc087df44"
+    },
+    {
+      "file": "src/plasma_2d/check_native.py",
+      "original_sha256": "835b930253bbcc4b2326e24a9d18e4320f0f523bbb6a647425d76ce88e42905c"
+    },
+    {
+      "file": "src/plasma_2d/check_checkpoint.py",
+      "original_sha256": "415a1b874b6f9af6e18db264401c70fb2c1a2ea845eda954d396dd198dfd3f41"
+    },
+    {
+      "file": "src/plasma_2d/UPSTREAM_LICENSE",
+      "original_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "file": "src/plasma_3d/pic3d.py",
+      "original_sha256": "9e659ac69eda0edd4b416558a9f8461ddc2d028dd5beede3063457219492bdd8"
+    },
+    {
+      "file": "src/plasma_3d/native_particles.cpp",
+      "original_sha256": "4b158ec747ef14fbf9686fe5e58e80ee4d1ed8cbefa262929683426b6be44728"
+    },
+    {
+      "file": "src/plasma_3d/run.py",
+      "original_sha256": "52be8b116aa6094144d6bdd1f828bf41d006851f5f9c1c61f7756d1bfadae36c"
+    },
+    {
+      "file": "src/plasma_3d/bias_study.py",
+      "original_sha256": "e723000238a1482936b58588cbf6c844e7ec07e40ebaa3bcd186e50e9f36dbe3"
+    },
+    {
+      "file": "src/plasma_3d/analyze_bias.py",
+      "original_sha256": "e3b8200579f92ad48626dddad5b63fbdb1ad8c0de8a5491844d429cf54feed12"
+    },
+    {
+      "file": "src/plasma_3d/check_bias.py",
+      "original_sha256": "f10402c3f7a904edb2b21fc98d05d2d39ceb1be3ddba2894d2ddf0efc9c894c1"
+    },
+    {
+      "file": "src/plasma_3d/check_numerics.py",
+      "original_sha256": "dc844d706785b67e68c6903f8c3418668f4bbc6f7e32c701dc646b5bed956f85"
+    },
+    {
+      "file": "src/plasma_3d/UPSTREAM_LICENSE",
+      "original_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "file": "src/plasma_bosch/runner.py",
+      "original_sha256": "89092f7aa6cfb9fe44933de66bf7aa88a7a0c3492576df01b2c789e8127ebb28"
+    },
+    {
+      "file": "src/plasma_bosch/io_utils.py",
+      "original_sha256": "1b299f4afc36428b3e8d7df901d36347d11e55d30326228edcd1c06cf46c7b77"
+    },
+    {
+      "file": "src/plasma_bosch/replay_flux.py",
+      "original_sha256": "7778dd8c4f6d1913a2436b0be4165fb7e9f07f6ba42937c3aaffd055c1b76503"
+    },
+    {
+      "file": "src/plasma_bosch/sample_incident_paths.py",
+      "original_sha256": "9cf09fd3b0345e31d6d57b8aac5f8724ed13bdc73a09fc9409786081967903f2"
+    },
+    {
+      "file": "src/plasma_bosch/prepare_native_paths.py",
+      "original_sha256": "04ecac484262d23cf56cca25801135537b8ec8b089c1b276aece6506c95d0d87"
+    },
+    {
+      "file": "src/plasma_bosch/check_planar.py",
+      "original_sha256": "91b1ae553044ad4b07be175300b5f8ff5f8a5ef862be165aeb40f372102aaeba"
+    },
+    {
+      "file": "src/plasma_bosch/check_io.py",
+      "original_sha256": "59fcf78014113c86b55b117f2593eb1155d2afb60106e69e95bd8900d322a635"
+    }
+  ],
+  "changes": "Publication copies: portable CPU affinity, no machine paths, optional Bosch wall limit, explicit eduPIC input path. Physics coefficients unchanged. Windows native kernels retained as source, no binaries."
+}

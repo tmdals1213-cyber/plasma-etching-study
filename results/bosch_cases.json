@@ -1,0 +1,1890 @@
+[
+  {
+    "case": "reference_025",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 0.6,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 10,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "reference_025"
+    },
+    "depth_um": 4.448187699252108,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.4876038015913525
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.4876038015913525
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.9569893560730087
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.9569893560730087
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.4141054257898855
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.4141054257898855
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.8579113608293114
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.8579113608293114
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 2.2891648777045392
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 2.2891648777045392
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.7088521180183207
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.7088521180183207
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.1223671878577473
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 3.1223671878577473
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.539606275593906
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.539606275593906
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 3.9739592672704873
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 3.9739592672704873
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 4.448187699252108
+      }
+    ]
+  },
+  {
+    "case": "grid_0125",
+    "config": {
+      "dx_um": 0.0125,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 0.6,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 10,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "grid_0125"
+    },
+    "depth_um": 4.288462385446895,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 9.99999999999987e-05
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 9.99999999999987e-05
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.4797978010240014
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.4797978010240014
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.9424911707669965
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.9424911707669965
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.3855800654424557
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.3855800654424557
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.8157522560411437
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.8157522560411437
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 2.23302313476556
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 2.23302313476556
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.6413124324618895
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.6413124324618895
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.043489444418129
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 3.043489444418129
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.4499064734457208
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.4499064734457208
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 3.8629982665970157
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 3.8629982665970157
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 4.288462385446895
+      }
+    ]
+  },
+  {
+    "case": "rays_512",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 0.6,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 10,
+      "rays": 512,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "rays_512"
+    },
+    "depth_um": 4.480739759515187,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.4876594673166154
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.4876594673166154
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.9555154224120312
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.9555154224120312
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.4166981975013586
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.4166981975013586
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.8620067914529856
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.8620067914529856
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 2.2934161525511443
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 2.2934161525511443
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.715294047092904
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.715294047092904
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.1327557497802263
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 3.1327557497802263
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.558968617753162
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.558968617753162
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 4.003386543273646
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 4.003386543273646
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 4.480739759515187
+      }
+    ]
+  },
+  {
+    "case": "cfl_010",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 0.6,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 10,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.1,
+      "name": "cfl_010"
+    },
+    "depth_um": 4.509834872591616,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.48718483893766645
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.48718483893766645
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.9568301082961551
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.9568301082961551
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.4190601719550582
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.4190601719550582
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.8632658096711017
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.8632658096711017
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 2.295722119349793
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 2.295722119349793
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.719659384173548
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.719659384173548
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.1416360148362545
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 3.1416360148362545
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.5746896832516266
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.5746896832516266
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 4.028344306959244
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 4.028344306959244
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 4.509834872591616
+      }
+    ]
+  },
+  {
+    "case": "deep_base",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 2.0,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 30,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "deep_base"
+    },
+    "depth_um": 38.74524962819147,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.42601312510511885
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.42601312510511885
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.8368493791248013
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.8368493791248013
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.2351109041593724
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.2351109041593724
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.6177823861867768
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.6177823861867768
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 1.98730268935532
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 1.98730268935532
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.346969958893247
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.346969958893247
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 2.698557372619143
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 2.698557372619143
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.0421639511309033
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.0421639511309033
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 3.3790737520696363
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 3.3790737520696363
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 3.7316025973105256
+      },
+      {
+        "cycle": 11,
+        "phase": "deposition",
+        "model_time_s": 165.0,
+        "depth_um": 3.7316025973105256
+      },
+      {
+        "cycle": 11,
+        "phase": "etch",
+        "model_time_s": 176.0,
+        "depth_um": 4.088152405992825
+      },
+      {
+        "cycle": 12,
+        "phase": "deposition",
+        "model_time_s": 181.0,
+        "depth_um": 4.088152405992825
+      },
+      {
+        "cycle": 12,
+        "phase": "etch",
+        "model_time_s": 192.0,
+        "depth_um": 4.4621130898750465
+      },
+      {
+        "cycle": 13,
+        "phase": "deposition",
+        "model_time_s": 197.0,
+        "depth_um": 4.4621130898750465
+      },
+      {
+        "cycle": 13,
+        "phase": "etch",
+        "model_time_s": 208.0,
+        "depth_um": 4.876129599408852
+      },
+      {
+        "cycle": 14,
+        "phase": "deposition",
+        "model_time_s": 213.0,
+        "depth_um": 4.876129599408852
+      },
+      {
+        "cycle": 14,
+        "phase": "etch",
+        "model_time_s": 224.0,
+        "depth_um": 5.35447305648645
+      },
+      {
+        "cycle": 15,
+        "phase": "deposition",
+        "model_time_s": 229.0,
+        "depth_um": 5.35447305648645
+      },
+      {
+        "cycle": 15,
+        "phase": "etch",
+        "model_time_s": 240.0,
+        "depth_um": 5.9657975327036254
+      },
+      {
+        "cycle": 16,
+        "phase": "deposition",
+        "model_time_s": 245.0,
+        "depth_um": 5.9657975327036254
+      },
+      {
+        "cycle": 16,
+        "phase": "etch",
+        "model_time_s": 256.0,
+        "depth_um": 7.127455575434045
+      },
+      {
+        "cycle": 17,
+        "phase": "deposition",
+        "model_time_s": 261.0,
+        "depth_um": 7.127455575434045
+      },
+      {
+        "cycle": 17,
+        "phase": "etch",
+        "model_time_s": 272.0,
+        "depth_um": 9.636586905212704
+      },
+      {
+        "cycle": 18,
+        "phase": "deposition",
+        "model_time_s": 277.0,
+        "depth_um": 9.636586905212704
+      },
+      {
+        "cycle": 18,
+        "phase": "etch",
+        "model_time_s": 288.0,
+        "depth_um": 13.115810095828074
+      },
+      {
+        "cycle": 19,
+        "phase": "deposition",
+        "model_time_s": 293.0,
+        "depth_um": 13.115810095828074
+      },
+      {
+        "cycle": 19,
+        "phase": "etch",
+        "model_time_s": 304.0,
+        "depth_um": 16.732958502476755
+      },
+      {
+        "cycle": 20,
+        "phase": "deposition",
+        "model_time_s": 309.0,
+        "depth_um": 16.732958502476755
+      },
+      {
+        "cycle": 20,
+        "phase": "etch",
+        "model_time_s": 320.0,
+        "depth_um": 19.97803061711118
+      },
+      {
+        "cycle": 21,
+        "phase": "deposition",
+        "model_time_s": 325.0,
+        "depth_um": 19.97803061711118
+      },
+      {
+        "cycle": 21,
+        "phase": "etch",
+        "model_time_s": 336.0,
+        "depth_um": 22.8406119343755
+      },
+      {
+        "cycle": 22,
+        "phase": "deposition",
+        "model_time_s": 341.0,
+        "depth_um": 22.8406119343755
+      },
+      {
+        "cycle": 22,
+        "phase": "etch",
+        "model_time_s": 352.0,
+        "depth_um": 25.32439307054604
+      },
+      {
+        "cycle": 23,
+        "phase": "deposition",
+        "model_time_s": 357.0,
+        "depth_um": 25.32439307054604
+      },
+      {
+        "cycle": 23,
+        "phase": "etch",
+        "model_time_s": 368.0,
+        "depth_um": 27.572000114614656
+      },
+      {
+        "cycle": 24,
+        "phase": "deposition",
+        "model_time_s": 373.0,
+        "depth_um": 27.572000114614656
+      },
+      {
+        "cycle": 24,
+        "phase": "etch",
+        "model_time_s": 384.0,
+        "depth_um": 29.557406800763143
+      },
+      {
+        "cycle": 25,
+        "phase": "deposition",
+        "model_time_s": 389.0,
+        "depth_um": 29.557406800763143
+      },
+      {
+        "cycle": 25,
+        "phase": "etch",
+        "model_time_s": 400.0,
+        "depth_um": 31.372990616546044
+      },
+      {
+        "cycle": 26,
+        "phase": "deposition",
+        "model_time_s": 405.0,
+        "depth_um": 31.372990616546044
+      },
+      {
+        "cycle": 26,
+        "phase": "etch",
+        "model_time_s": 416.0,
+        "depth_um": 33.04714372846899
+      },
+      {
+        "cycle": 27,
+        "phase": "deposition",
+        "model_time_s": 421.0,
+        "depth_um": 33.04714372846899
+      },
+      {
+        "cycle": 27,
+        "phase": "etch",
+        "model_time_s": 432.0,
+        "depth_um": 34.61553655283758
+      },
+      {
+        "cycle": 28,
+        "phase": "deposition",
+        "model_time_s": 437.0,
+        "depth_um": 34.61553655283758
+      },
+      {
+        "cycle": 28,
+        "phase": "etch",
+        "model_time_s": 448.0,
+        "depth_um": 36.08315651060324
+      },
+      {
+        "cycle": 29,
+        "phase": "deposition",
+        "model_time_s": 453.0,
+        "depth_um": 36.08315651060324
+      },
+      {
+        "cycle": 29,
+        "phase": "etch",
+        "model_time_s": 464.0,
+        "depth_um": 37.44740991012166
+      },
+      {
+        "cycle": 30,
+        "phase": "deposition",
+        "model_time_s": 469.0,
+        "depth_um": 37.44740991012166
+      },
+      {
+        "cycle": 30,
+        "phase": "etch",
+        "model_time_s": 480.0,
+        "depth_um": 38.74524962819147
+      }
+    ]
+  },
+  {
+    "case": "deep_dep3",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 2.0,
+      "dep_s": 3.0,
+      "etch_s": 11.0,
+      "cycles": 30,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "deep_dep3"
+    },
+    "depth_um": 38.33486561006449,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 3.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 14.0,
+        "depth_um": 0.5300078343557725
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 17.0,
+        "depth_um": 0.5300078343557725
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 28.0,
+        "depth_um": 1.0126451197557804
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 31.0,
+        "depth_um": 1.0126451197557804
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 42.0,
+        "depth_um": 1.4652316841452164
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 45.0,
+        "depth_um": 1.4652316841452164
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 56.0,
+        "depth_um": 1.8890287494918034
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 59.0,
+        "depth_um": 1.8890287494918034
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 70.0,
+        "depth_um": 2.289146099567023
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 73.0,
+        "depth_um": 2.289146099567023
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 84.0,
+        "depth_um": 2.6702638929936984
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 87.0,
+        "depth_um": 2.6702638929936984
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 98.0,
+        "depth_um": 3.0356589128291924
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 3.0356589128291924
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.387877869256822
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 115.0,
+        "depth_um": 3.387877869256822
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 126.0,
+        "depth_um": 3.7299183745406874
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 129.0,
+        "depth_um": 3.7299183745406874
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 140.0,
+        "depth_um": 4.0641942689060615
+      },
+      {
+        "cycle": 11,
+        "phase": "deposition",
+        "model_time_s": 143.0,
+        "depth_um": 4.0641942689060615
+      },
+      {
+        "cycle": 11,
+        "phase": "etch",
+        "model_time_s": 154.0,
+        "depth_um": 4.393367740321322
+      },
+      {
+        "cycle": 12,
+        "phase": "deposition",
+        "model_time_s": 157.0,
+        "depth_um": 4.393367740321322
+      },
+      {
+        "cycle": 12,
+        "phase": "etch",
+        "model_time_s": 168.0,
+        "depth_um": 4.719245466297071
+      },
+      {
+        "cycle": 13,
+        "phase": "deposition",
+        "model_time_s": 171.0,
+        "depth_um": 4.719245466297071
+      },
+      {
+        "cycle": 13,
+        "phase": "etch",
+        "model_time_s": 182.0,
+        "depth_um": 5.043382367393177
+      },
+      {
+        "cycle": 14,
+        "phase": "deposition",
+        "model_time_s": 185.0,
+        "depth_um": 5.043382367393177
+      },
+      {
+        "cycle": 14,
+        "phase": "etch",
+        "model_time_s": 196.0,
+        "depth_um": 5.389073840253044
+      },
+      {
+        "cycle": 15,
+        "phase": "deposition",
+        "model_time_s": 199.0,
+        "depth_um": 5.389073840253044
+      },
+      {
+        "cycle": 15,
+        "phase": "etch",
+        "model_time_s": 210.0,
+        "depth_um": 5.75274499634666
+      },
+      {
+        "cycle": 16,
+        "phase": "deposition",
+        "model_time_s": 213.0,
+        "depth_um": 5.75274499634666
+      },
+      {
+        "cycle": 16,
+        "phase": "etch",
+        "model_time_s": 224.0,
+        "depth_um": 6.146122889436798
+      },
+      {
+        "cycle": 17,
+        "phase": "deposition",
+        "model_time_s": 227.0,
+        "depth_um": 6.146122889436798
+      },
+      {
+        "cycle": 17,
+        "phase": "etch",
+        "model_time_s": 238.0,
+        "depth_um": 6.5857730553617735
+      },
+      {
+        "cycle": 18,
+        "phase": "deposition",
+        "model_time_s": 241.0,
+        "depth_um": 6.5857730553617735
+      },
+      {
+        "cycle": 18,
+        "phase": "etch",
+        "model_time_s": 252.0,
+        "depth_um": 7.095346798111748
+      },
+      {
+        "cycle": 19,
+        "phase": "deposition",
+        "model_time_s": 255.0,
+        "depth_um": 7.095346798111748
+      },
+      {
+        "cycle": 19,
+        "phase": "etch",
+        "model_time_s": 266.0,
+        "depth_um": 7.7242876010737405
+      },
+      {
+        "cycle": 20,
+        "phase": "deposition",
+        "model_time_s": 269.0,
+        "depth_um": 7.7242876010737405
+      },
+      {
+        "cycle": 20,
+        "phase": "etch",
+        "model_time_s": 280.0,
+        "depth_um": 8.700614164546126
+      },
+      {
+        "cycle": 21,
+        "phase": "deposition",
+        "model_time_s": 283.0,
+        "depth_um": 8.700614164546126
+      },
+      {
+        "cycle": 21,
+        "phase": "etch",
+        "model_time_s": 294.0,
+        "depth_um": 10.958124538196762
+      },
+      {
+        "cycle": 22,
+        "phase": "deposition",
+        "model_time_s": 297.0,
+        "depth_um": 10.958124538196762
+      },
+      {
+        "cycle": 22,
+        "phase": "etch",
+        "model_time_s": 308.0,
+        "depth_um": 14.76625966958931
+      },
+      {
+        "cycle": 23,
+        "phase": "deposition",
+        "model_time_s": 311.0,
+        "depth_um": 14.76625966958931
+      },
+      {
+        "cycle": 23,
+        "phase": "etch",
+        "model_time_s": 322.0,
+        "depth_um": 18.901976786069906
+      },
+      {
+        "cycle": 24,
+        "phase": "deposition",
+        "model_time_s": 325.0,
+        "depth_um": 18.901976786069906
+      },
+      {
+        "cycle": 24,
+        "phase": "etch",
+        "model_time_s": 336.0,
+        "depth_um": 22.719762590730962
+      },
+      {
+        "cycle": 25,
+        "phase": "deposition",
+        "model_time_s": 339.0,
+        "depth_um": 22.719762590730962
+      },
+      {
+        "cycle": 25,
+        "phase": "etch",
+        "model_time_s": 350.0,
+        "depth_um": 26.124432346391423
+      },
+      {
+        "cycle": 26,
+        "phase": "deposition",
+        "model_time_s": 353.0,
+        "depth_um": 26.124432346391423
+      },
+      {
+        "cycle": 26,
+        "phase": "etch",
+        "model_time_s": 364.0,
+        "depth_um": 29.083676937908674
+      },
+      {
+        "cycle": 27,
+        "phase": "deposition",
+        "model_time_s": 367.0,
+        "depth_um": 29.083676937908674
+      },
+      {
+        "cycle": 27,
+        "phase": "etch",
+        "model_time_s": 378.0,
+        "depth_um": 31.70271456959646
+      },
+      {
+        "cycle": 28,
+        "phase": "deposition",
+        "model_time_s": 381.0,
+        "depth_um": 31.70271456959646
+      },
+      {
+        "cycle": 28,
+        "phase": "etch",
+        "model_time_s": 392.0,
+        "depth_um": 34.0896878315575
+      },
+      {
+        "cycle": 29,
+        "phase": "deposition",
+        "model_time_s": 395.0,
+        "depth_um": 34.0896878315575
+      },
+      {
+        "cycle": 29,
+        "phase": "etch",
+        "model_time_s": 406.0,
+        "depth_um": 36.308044369630586
+      },
+      {
+        "cycle": 30,
+        "phase": "deposition",
+        "model_time_s": 409.0,
+        "depth_um": 36.308044369630586
+      },
+      {
+        "cycle": 30,
+        "phase": "etch",
+        "model_time_s": 420.0,
+        "depth_um": 38.33486561006449
+      }
+    ]
+  },
+  {
+    "case": "deep_dep7",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 2.0,
+      "dep_s": 7.0,
+      "etch_s": 11.0,
+      "cycles": 30,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261202,
+      "cfl": 0.2,
+      "name": "deep_dep7"
+    },
+    "depth_um": 35.35604313230087,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 7.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 18.0,
+        "depth_um": 0.3077151247611934
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 25.0,
+        "depth_um": 0.3077151247611934
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 36.0,
+        "depth_um": 0.6274723134012361
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 43.0,
+        "depth_um": 0.6274723134012361
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 54.0,
+        "depth_um": 0.9510625546093068
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 61.0,
+        "depth_um": 0.9510625546093068
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 72.0,
+        "depth_um": 1.2757561095634211
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 79.0,
+        "depth_um": 1.2757561095634211
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 90.0,
+        "depth_um": 1.6021928197583197
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 97.0,
+        "depth_um": 1.6021928197583197
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 108.0,
+        "depth_um": 1.9337531352937232
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 115.0,
+        "depth_um": 1.9337531352937232
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 126.0,
+        "depth_um": 2.27279096700542
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 2.27279096700542
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 2.629505372503065
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 151.0,
+        "depth_um": 2.629505372503065
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 162.0,
+        "depth_um": 3.0121984362659946
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 169.0,
+        "depth_um": 3.0121984362659946
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 180.0,
+        "depth_um": 3.429255069440547
+      },
+      {
+        "cycle": 11,
+        "phase": "deposition",
+        "model_time_s": 187.0,
+        "depth_um": 3.429255069440547
+      },
+      {
+        "cycle": 11,
+        "phase": "etch",
+        "model_time_s": 198.0,
+        "depth_um": 3.966199827839895
+      },
+      {
+        "cycle": 12,
+        "phase": "deposition",
+        "model_time_s": 205.0,
+        "depth_um": 3.966199827839895
+      },
+      {
+        "cycle": 12,
+        "phase": "etch",
+        "model_time_s": 216.0,
+        "depth_um": 4.877875337923196
+      },
+      {
+        "cycle": 13,
+        "phase": "deposition",
+        "model_time_s": 223.0,
+        "depth_um": 4.877875337923196
+      },
+      {
+        "cycle": 13,
+        "phase": "etch",
+        "model_time_s": 234.0,
+        "depth_um": 7.178844004312227
+      },
+      {
+        "cycle": 14,
+        "phase": "deposition",
+        "model_time_s": 241.0,
+        "depth_um": 7.178844004312227
+      },
+      {
+        "cycle": 14,
+        "phase": "etch",
+        "model_time_s": 252.0,
+        "depth_um": 10.364002315529923
+      },
+      {
+        "cycle": 15,
+        "phase": "deposition",
+        "model_time_s": 259.0,
+        "depth_um": 10.364002315529923
+      },
+      {
+        "cycle": 15,
+        "phase": "etch",
+        "model_time_s": 270.0,
+        "depth_um": 13.588414623348047
+      },
+      {
+        "cycle": 16,
+        "phase": "deposition",
+        "model_time_s": 277.0,
+        "depth_um": 13.588414623348047
+      },
+      {
+        "cycle": 16,
+        "phase": "etch",
+        "model_time_s": 288.0,
+        "depth_um": 16.449182205100662
+      },
+      {
+        "cycle": 17,
+        "phase": "deposition",
+        "model_time_s": 295.0,
+        "depth_um": 16.449182205100662
+      },
+      {
+        "cycle": 17,
+        "phase": "etch",
+        "model_time_s": 306.0,
+        "depth_um": 18.88949349330454
+      },
+      {
+        "cycle": 18,
+        "phase": "deposition",
+        "model_time_s": 313.0,
+        "depth_um": 18.88949349330454
+      },
+      {
+        "cycle": 18,
+        "phase": "etch",
+        "model_time_s": 324.0,
+        "depth_um": 20.95779278177391
+      },
+      {
+        "cycle": 19,
+        "phase": "deposition",
+        "model_time_s": 331.0,
+        "depth_um": 20.95779278177391
+      },
+      {
+        "cycle": 19,
+        "phase": "etch",
+        "model_time_s": 342.0,
+        "depth_um": 22.825650695990014
+      },
+      {
+        "cycle": 20,
+        "phase": "deposition",
+        "model_time_s": 349.0,
+        "depth_um": 22.825650695990014
+      },
+      {
+        "cycle": 20,
+        "phase": "etch",
+        "model_time_s": 360.0,
+        "depth_um": 24.466313660661328
+      },
+      {
+        "cycle": 21,
+        "phase": "deposition",
+        "model_time_s": 367.0,
+        "depth_um": 24.466313660661328
+      },
+      {
+        "cycle": 21,
+        "phase": "etch",
+        "model_time_s": 378.0,
+        "depth_um": 25.92819692836722
+      },
+      {
+        "cycle": 22,
+        "phase": "deposition",
+        "model_time_s": 385.0,
+        "depth_um": 25.92819692836722
+      },
+      {
+        "cycle": 22,
+        "phase": "etch",
+        "model_time_s": 396.0,
+        "depth_um": 27.278539737471984
+      },
+      {
+        "cycle": 23,
+        "phase": "deposition",
+        "model_time_s": 403.0,
+        "depth_um": 27.278539737471984
+      },
+      {
+        "cycle": 23,
+        "phase": "etch",
+        "model_time_s": 414.0,
+        "depth_um": 28.547856676329424
+      },
+      {
+        "cycle": 24,
+        "phase": "deposition",
+        "model_time_s": 421.0,
+        "depth_um": 28.547856676329424
+      },
+      {
+        "cycle": 24,
+        "phase": "etch",
+        "model_time_s": 432.0,
+        "depth_um": 29.732275908742846
+      },
+      {
+        "cycle": 25,
+        "phase": "deposition",
+        "model_time_s": 439.0,
+        "depth_um": 29.732275908742846
+      },
+      {
+        "cycle": 25,
+        "phase": "etch",
+        "model_time_s": 450.0,
+        "depth_um": 30.825667913112497
+      },
+      {
+        "cycle": 26,
+        "phase": "deposition",
+        "model_time_s": 457.0,
+        "depth_um": 30.825667913112497
+      },
+      {
+        "cycle": 26,
+        "phase": "etch",
+        "model_time_s": 468.0,
+        "depth_um": 31.842095214311044
+      },
+      {
+        "cycle": 27,
+        "phase": "deposition",
+        "model_time_s": 475.0,
+        "depth_um": 31.842095214311044
+      },
+      {
+        "cycle": 27,
+        "phase": "etch",
+        "model_time_s": 486.0,
+        "depth_um": 32.794625494393344
+      },
+      {
+        "cycle": 28,
+        "phase": "deposition",
+        "model_time_s": 493.0,
+        "depth_um": 32.794625494393344
+      },
+      {
+        "cycle": 28,
+        "phase": "etch",
+        "model_time_s": 504.0,
+        "depth_um": 33.69726913363632
+      },
+      {
+        "cycle": 29,
+        "phase": "deposition",
+        "model_time_s": 511.0,
+        "depth_um": 33.69726913363632
+      },
+      {
+        "cycle": 29,
+        "phase": "etch",
+        "model_time_s": 522.0,
+        "depth_um": 34.54964489057131
+      },
+      {
+        "cycle": 30,
+        "phase": "deposition",
+        "model_time_s": 529.0,
+        "depth_um": 34.54964489057131
+      },
+      {
+        "cycle": 30,
+        "phase": "etch",
+        "model_time_s": 540.0,
+        "depth_um": 35.35604313230087
+      }
+    ]
+  },
+  {
+    "case": "seed_repeat",
+    "config": {
+      "dx_um": 0.025,
+      "extent_um": 3.5,
+      "radius_um": 1.0,
+      "mask_um": 0.6,
+      "dep_s": 5.0,
+      "etch_s": 11.0,
+      "cycles": 10,
+      "rays": 128,
+      "threads": 16,
+      "seed": 20261203,
+      "cfl": 0.2,
+      "name": "seed_repeat"
+    },
+    "depth_um": 4.497525480830789,
+    "history": [
+      {
+        "cycle": 0,
+        "phase": "initial",
+        "model_time_s": 0.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "deposition",
+        "model_time_s": 5.0,
+        "depth_um": 0.0001000000000000001
+      },
+      {
+        "cycle": 1,
+        "phase": "etch",
+        "model_time_s": 16.0,
+        "depth_um": 0.4897453921782054
+      },
+      {
+        "cycle": 2,
+        "phase": "deposition",
+        "model_time_s": 21.0,
+        "depth_um": 0.4897453921782054
+      },
+      {
+        "cycle": 2,
+        "phase": "etch",
+        "model_time_s": 32.0,
+        "depth_um": 0.9593471480179636
+      },
+      {
+        "cycle": 3,
+        "phase": "deposition",
+        "model_time_s": 37.0,
+        "depth_um": 0.9593471480179636
+      },
+      {
+        "cycle": 3,
+        "phase": "etch",
+        "model_time_s": 48.0,
+        "depth_um": 1.4185848373285808
+      },
+      {
+        "cycle": 4,
+        "phase": "deposition",
+        "model_time_s": 53.0,
+        "depth_um": 1.4185848373285808
+      },
+      {
+        "cycle": 4,
+        "phase": "etch",
+        "model_time_s": 64.0,
+        "depth_um": 1.8630088742295134
+      },
+      {
+        "cycle": 5,
+        "phase": "deposition",
+        "model_time_s": 69.0,
+        "depth_um": 1.8630088742295134
+      },
+      {
+        "cycle": 5,
+        "phase": "etch",
+        "model_time_s": 80.0,
+        "depth_um": 2.2944306959511844
+      },
+      {
+        "cycle": 6,
+        "phase": "deposition",
+        "model_time_s": 85.0,
+        "depth_um": 2.2944306959511844
+      },
+      {
+        "cycle": 6,
+        "phase": "etch",
+        "model_time_s": 96.0,
+        "depth_um": 2.717799139226307
+      },
+      {
+        "cycle": 7,
+        "phase": "deposition",
+        "model_time_s": 101.0,
+        "depth_um": 2.717799139226307
+      },
+      {
+        "cycle": 7,
+        "phase": "etch",
+        "model_time_s": 112.0,
+        "depth_um": 3.1392090446863086
+      },
+      {
+        "cycle": 8,
+        "phase": "deposition",
+        "model_time_s": 117.0,
+        "depth_um": 3.1392090446863086
+      },
+      {
+        "cycle": 8,
+        "phase": "etch",
+        "model_time_s": 128.0,
+        "depth_um": 3.569025052945088
+      },
+      {
+        "cycle": 9,
+        "phase": "deposition",
+        "model_time_s": 133.0,
+        "depth_um": 3.569025052945088
+      },
+      {
+        "cycle": 9,
+        "phase": "etch",
+        "model_time_s": 144.0,
+        "depth_um": 4.01969125781121
+      },
+      {
+        "cycle": 10,
+        "phase": "deposition",
+        "model_time_s": 149.0,
+        "depth_um": 4.01969125781121
+      },
+      {
+        "cycle": 10,
+        "phase": "etch",
+        "model_time_s": 160.0,
+        "depth_um": 4.497525480830789
+      }
+    ]
+  }
+]

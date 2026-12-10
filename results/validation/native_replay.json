@@ -1,0 +1,9 @@
+{
+  "native_states": 21,
+  "all_flux_finite_nonnegative": true,
+  "original_depth_um": 4.448187699252108,
+  "replay_depth_um": 4.463170608943589,
+  "relative_depth_difference": 0.0033683177744500805,
+  "exact_historical_reproduction_claimed": false,
+  "completed": "2026-12-10T13:38:09.391209+09:00"
+}

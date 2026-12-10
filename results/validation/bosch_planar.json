@@ -1,0 +1,12 @@
+{
+  "stage": "passed",
+  "engine": "CPU_TRIANGLE",
+  "grid_um": 0.025,
+  "deposited_top_um": 0.051552433412610524,
+  "expected_flat_deposition_um": 0.051562500000000004,
+  "centre_flat_etch_um": 0.4999460621711746,
+  "expected_after_film_clear_um": 0.5000458948339483,
+  "Si_unchanged_during_deposition": true,
+  "domain_restart_exact_geometry": true,
+  "scope": "Flat-rate and interface/restart checks, not experimental validation; MC flux and interface discretization tolerances explicit."
+}

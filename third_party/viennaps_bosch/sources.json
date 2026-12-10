@@ -1,0 +1,27 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/ViennaTools/ViennaPS/v4.7.0/examples/boschProcess/boschProcessSimulate.py",
+    "file": "boschProcessSimulate.py",
+    "sha256": "7729fb3c221917f8d099ad022a51bf20ac12b91950b80a2df20fa78a3eb27eff"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/ViennaTools/ViennaPS/v4.7.0/examples/boschProcess/boschProcessRayTracing.py",
+    "file": "boschProcessRayTracing.py",
+    "sha256": "64f314bdd2076a7a9d09e8a0bd639aaf5e5396ddae686e7202410ce611dfbb33"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/ViennaTools/ViennaPS/v4.7.0/examples/boschProcess/config.txt",
+    "file": "config.txt",
+    "sha256": "cbeac4f7e92faab67a5bf0a72c21bf37429f4ad5be7a6409d10df7619ee3f7d5"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/ViennaTools/ViennaPS/v4.7.0/examples/boschProcess/configBoschRayTracing.txt",
+    "file": "configBoschRayTracing.txt",
+    "sha256": "840e10fd4b9f55d819ac23ae921d9421c16bc768e392be288485236cb34ae0a3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/ViennaTools/ViennaPS/v4.7.0/LICENSE",
+    "file": "LICENSE",
+    "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+  }
+]

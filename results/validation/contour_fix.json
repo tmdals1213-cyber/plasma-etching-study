@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "cause": "Merging near-coincident scanline intersections changed parity and filled open-ended strips. Duplicate/shared and degenerate material section edges also require topological handling.",
+  "fix": "Polygonize bounded section faces; classify each face with the even-odd rule; rasterize face interiors. No simulation or flux values changed.",
+  "datasets": [
+    {
+      "dataset": "native_replay",
+      "states": 21,
+      "materials": 3,
+      "outside_material_bounds_pixels": 0,
+      "substrate_preserved": true
+    },
+    {
+      "dataset": "deep_dep3",
+      "states": 31,
+      "materials": 3,
+      "outside_material_bounds_pixels": 0,
+      "substrate_preserved": true
+    },
+    {
+      "dataset": "deep_base",
+      "states": 31,
+      "materials": 3,
+      "outside_material_bounds_pixels": 0,
+      "substrate_preserved": true
+    },
+    {
+      "dataset": "deep_dep7",
+      "states": 31,
+      "materials": 3,
+      "outside_material_bounds_pixels": 0,
+      "substrate_preserved": true
+    }
+  ],
+  "native_checkpoint_hashes_unchanged": true,
+  "analytical_duplicate_edge_and_spur_test": true,
+  "flux_raster_values_unchanged": true
+}

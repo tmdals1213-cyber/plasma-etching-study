@@ -1,0 +1,16 @@
+{
+  "manufactured_relative_errors": [
+    0.012869475343218544,
+    0.003198954970555899
+  ],
+  "refinement_error_ratio": 4.023024850825627,
+  "CIC_particle_count_error": 0.0,
+  "constant_and_linear_gather": true,
+  "vacuum_electrode_solution": true,
+  "one_dimensional_limit_max_potential_error_V": 3.950617610826157e-12,
+  "transverse_field_response": true,
+  "scattering_angles_and_norm": true,
+  "collision_thresholds": true,
+  "ionization_pair_balance": true,
+  "inelastic_energy_budget_relative_recoil": 1.1218858269290651e-05
+}

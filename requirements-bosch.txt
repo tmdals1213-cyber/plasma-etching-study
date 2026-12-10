@@ -1,0 +1,4 @@
+-r requirements.txt
+ViennaPS==4.7.0
+ViennaLS==5.10.0
+vtk>=9.4

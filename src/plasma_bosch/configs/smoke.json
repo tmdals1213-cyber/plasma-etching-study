@@ -1,0 +1,14 @@
+{
+  "dx_um": 0.2,
+  "extent_um": 3.5,
+  "radius_um": 1.0,
+  "mask_um": 0.6,
+  "dep_s": 0.05,
+  "etch_s": 0.05,
+  "cycles": 1,
+  "rays": 16,
+  "threads": 1,
+  "seed": 20261202,
+  "cfl": 0.2,
+  "name": "smoke"
+}

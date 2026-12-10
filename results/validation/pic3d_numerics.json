@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "manufactured_mode_max_error_V": 9.992007221626409e-16,
+  "poisson_relative_residual": 9.103241053224445e-14,
+  "CIC_native_python_relative_error": 3.0573533921125266e-16,
+  "charge_particles_error": 0.0,
+  "three_axis_push_max_error": 0.0,
+  "uniform_z_reduction_to_2D_max_error_V": 5.684341886080802e-14,
+  "population_balance": true,
+  "ionization_events_in_test": 64
+}

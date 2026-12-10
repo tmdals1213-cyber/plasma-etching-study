@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-10",
+  "python_compileall": "passed",
+  "plot_regeneration": "passed; figures visually inspected",
+  "native_build": "Tests use previously built local DLLs matching the unchanged numerical C++ sources; compiler rebuild not performed. DLLs are excluded from publication.",
+  "checks": {
+    "plasma_2d/numerics_checks": {
+      "manufactured_relative_errors": [
+        0.012869475343218544,
+        0.003198954970555899
+      ],
+      "refinement_error_ratio": 4.023024850825627,
+      "CIC_particle_count_error": 0.0,
+      "constant_and_linear_gather": true,
+      "vacuum_electrode_solution": true,
+      "one_dimensional_limit_max_potential_error_V": 3.950617610826157e-12,
+      "transverse_field_response": true,
+      "scattering_angles_and_norm": true,
+      "collision_thresholds": true,
+      "ionization_pair_balance": true,
+      "inelastic_energy_budget_relative_recoil": 1.1218858269290651e-05
+    },
+    "plasma_2d/native_checks": {
+      "CIC_relative_max_error": 1.7858717740731804e-16,
+      "collisionless_push_max_absolute_difference": 3.637978807091713e-12,
+      "wall_crossing_interpolation": true,
+      "ionization_pair_balance": true,
+      "inelastic_energy_budget": true,
+      "synthetic_integration_steps": 200,
+      "synthetic_integration_seconds": 0.04491940001025796,
+      "ion_collision_stride": 20,
+      "note": "Synthetic-population check, not a full-size performance benchmark. Collision random streams differ from Python; same physical models, deterministic particle/field operators cross-checked."
+    },
+    "plasma_2d/checkpoint_checks": {
+      "particle_state_bitwise_equal_after_restart": true,
+      "collision_counts_equal": true,
+      "RNG_and_normal_distribution_cache_restored": true
+    },
+    "plasma_3d/numerics_checks": {
+      "passed": true,
+      "manufactured_mode_max_error_V": 9.992007221626409e-16,
+      "poisson_relative_residual": 9.103241053224445e-14,
+      "CIC_native_python_relative_error": 3.0573533921125266e-16,
+      "charge_particles_error": 0.0,
+      "three_axis_push_max_error": 0.0,
+      "uniform_z_reduction_to_2D_max_error_V": 5.684341886080802e-14,
+      "population_balance": true,
+      "ionization_events_in_test": 64
+    },
+    "plasma_bosch/planar_checks": {
+      "stage": "passed",
+      "engine": "CPU_TRIANGLE",
+      "grid_um": 0.025,
+      "deposited_top_um": 0.051552433412610524,
+      "expected_flat_deposition_um": 0.051562500000000004,
+      "centre_flat_etch_um": 0.4999460621711746,
+      "expected_after_film_clear_um": 0.5000458948339483,
+      "Si_unchanged_during_deposition": true,
+      "domain_restart_exact_geometry": true,
+      "scope": "Flat-rate and interface/restart checks, not experimental validation; MC flux and interface discretization tolerances explicit."
+    },
+    "plasma_bosch/io_checks": {
+      "stage": "passed",
+      "transient_reader_lock_retried": true,
+      "retry_elapsed_seconds": 0.2586349999764934,
+      "persistent_status_lock_does_not_raise": true,
+      "old_valid_status_retained": true,
+      "critical_write_failure_not_hidden": true,
+      "temporary_files_cleaned": true
+    }
+  },
+  "bosch_smoke": {
+    "stage": "complete",
+    "cycles": 1,
+    "threads": 1,
+    "scope": "Execution only; coarse/short case has no quantitative physical interpretation."
+  },
+  "warm_start_loader": "Passed using original excluded checkpoint; hash and particle counts verified."
+}

@@ -1,0 +1,14 @@
+{
+  "dx_um": 0.025,
+  "extent_um": 3.5,
+  "radius_um": 1.0,
+  "mask_um": 2.0,
+  "dep_s": 3.0,
+  "etch_s": 11.0,
+  "cycles": 30,
+  "rays": 128,
+  "threads": 16,
+  "seed": 20261202,
+  "cfl": 0.2,
+  "name": "deep_dep3"
+}

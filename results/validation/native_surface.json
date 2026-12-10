@@ -1,0 +1,6 @@
+{
+  "states": 21,
+  "native_source_hashes_verified": true,
+  "outer_surface_has_no_internal_material_interfaces": true,
+  "method": "Domain.saveSurfaceMesh(addInterfaces=False) on each retained native checkpoint; same external geometry used by particle transport."
+}

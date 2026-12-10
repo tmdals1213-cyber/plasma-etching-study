@@ -1,0 +1,10 @@
+{
+  "case": "reference_10Pa",
+  "cycles": 3021,
+  "averaging_cycles": 1000,
+  "electron_density_relative_L1": 0.015093735359879295,
+  "grounded_mean_ion_energy_relative_error": 0.0004969573255954041,
+  "grounded_ion_energy_distribution_TV": 0.012832999999999994,
+  "reference": "eduPIC author-supplied numerical reference; Donko et al. 2021; doi:10.1088/1361-6595/ac0b55",
+  "scope": "Numerical reproduction, not independent experimental validation or full discretization convergence."
+}

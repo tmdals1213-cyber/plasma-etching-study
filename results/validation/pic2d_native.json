@@ -1,0 +1,12 @@
+{
+  "CIC_relative_max_error": 1.7858717740731804e-16,
+  "collisionless_push_max_absolute_difference": 3.637978807091713e-12,
+  "wall_crossing_interpolation": true,
+  "ionization_pair_balance": true,
+  "inelastic_energy_budget": true,
+  "benchmark_steps": 200,
+  "benchmark_seconds": 0.9000248000957072,
+  "estimated_seconds_per_RF": 36.00099200382829,
+  "ion_collision_stride": 20,
+  "note": "Collision random streams differ from Python; same physical models, deterministic particle/field operators cross-checked."
+}

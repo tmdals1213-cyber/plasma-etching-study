@@ -1,0 +1,9 @@
+{
+  "stage": "passed",
+  "transient_reader_lock_retried": true,
+  "retry_elapsed_seconds": 0.26084059989079833,
+  "persistent_status_lock_does_not_raise": true,
+  "old_valid_status_retained": true,
+  "critical_write_failure_not_hidden": true,
+  "temporary_files_cleaned": true
+}
